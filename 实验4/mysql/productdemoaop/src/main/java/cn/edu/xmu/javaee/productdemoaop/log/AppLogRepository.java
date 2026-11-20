@@ -1,0 +1,8 @@
+package cn.edu.xmu.javaee.productdemoaop.log;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
+
+public interface AppLogRepository extends JpaRepository<AppLogEntity, String>,
+        JpaSpecificationExecutor<AppLogEntity> {
+}
