@@ -1,0 +1,45 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: productdemo-webflux-r2dbc
+  r2dbc:
+    url: r2dbc:mysql://${DB_HOST:mysql}:${DB_PORT:3306}/${DB_NAME:oomall_demo}?serverZoneId=Asia/Shanghai
+    username: ${DB_USERNAME:demouser}
+    password: ${DB_PASSWORD}
+    pool:
+      enabled: true
+      initial-size: 3
+      min-idle: 3
+      max-size: 100
+      max-idle-time: 30m
+  codec:
+    max-in-memory-size: 2MB
+  messages:
+    basename: i18n/messages
+    fallback-to-system-locale: false
+    encoding: UTF-8
+  jackson:
+    default-property-inclusion: non_null
+    time-zone: Asia/Shanghai
+  sql:
+    init:
+      mode: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  charset:
+    console: UTF-8
+    file: UTF-8
+  level:
+    cn.edu.xmu.javaee.productdemo: debug
+    org.springframework.r2dbc: info
