@@ -1,0 +1,34 @@
+{
+  "Products" : {
+    "transaction" : "Products",
+    "sampleCount" : 1200,
+    "errorCount" : 1,
+    "errorPct" : 0.083333336,
+    "meanResTime" : 4.472500000000013,
+    "medianResTime" : 3.0,
+    "minResTime" : 2.0,
+    "maxResTime" : 84.0,
+    "pct1ResTime" : 4.0,
+    "pct2ResTime" : 4.0,
+    "pct3ResTime" : 73.0,
+    "throughput" : 127.1860095389507,
+    "receivedKBytesPerSec" : 202.1989475688924,
+    "sentKBytesPerSec" : 30.802861685214626
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 1200,
+    "errorCount" : 1,
+    "errorPct" : 0.083333336,
+    "meanResTime" : 4.472500000000013,
+    "medianResTime" : 3.0,
+    "minResTime" : 2.0,
+    "maxResTime" : 84.0,
+    "pct1ResTime" : 4.0,
+    "pct2ResTime" : 4.0,
+    "pct3ResTime" : 73.0,
+    "throughput" : 127.1860095389507,
+    "receivedKBytesPerSec" : 202.1989475688924,
+    "sentKBytesPerSec" : 30.802861685214626
+  }
+}
